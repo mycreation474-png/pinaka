@@ -1,0 +1,6 @@
+{
+  "name": "Sprout Studio",
+  "description": "An interactive, illustrated learning studio for 6-year-olds covering phonics, counting and math, shapes and patterns, telling time, and nature discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
